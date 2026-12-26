@@ -1,0 +1,6 @@
+[submodule "vendor/discobot"]
+	path = vendor/discobot
+	url = https://github.com/iw978599/discobot.git
+[submodule "vendor/croon"]
+	path = vendor/croon
+	url = https://github.com/iw978599/discobot-croon.git
